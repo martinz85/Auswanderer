@@ -1,0 +1,12 @@
+# BMad Core Module Configuration
+# Version: 6.0.0-alpha.23
+
+# Global settings
+project_root: "."
+bmad_folder: "_bmad"
+
+# Feature flags
+party_mode_enabled: true
+advanced_elicitation_enabled: true
+brainstorming_enabled: true
+

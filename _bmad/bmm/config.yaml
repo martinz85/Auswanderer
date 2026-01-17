@@ -1,0 +1,19 @@
+# BMad Method Module Configuration
+# Version: 6.0.0-alpha.23
+
+# Output folder for generated documents
+output_folder: "_bmad-output"
+
+# Project type (greenfield or brownfield)
+project_type: "greenfield"
+
+# Default track (quick-flow, bmad-method, or enterprise)
+default_track: "bmad-method"
+
+# TEA (Test Architect) settings
+tea_use_playwright_utils: false
+tea_use_mcp_enhancements: false
+
+# Party mode settings
+party_mode_enabled: true
+

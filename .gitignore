@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# Package files (temporary installation artifacts)
+*.tgz
+
